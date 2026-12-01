@@ -1,0 +1,15 @@
+# Ignore the virtual environment
+.venv/
+venv/
+
+# Ignore large map files
+*.osm
+*.pbf
+
+# Ignore backend (not merged yet)
+backend/
+
+# Ignore OS and VS Code files
+.vscode/
+.DS_Store
+Thumbs.db
